@@ -1,5 +1,7 @@
 # Moderne Workshop Telemetry
 
+![Workshop impact dashboard showing hours saved, recipes run, people, and recipe savings cards](docs/dashboard.png)
+
 A small, dependency-free Node.js microsite for Moderne workshops.
 
 - **`/`: live dashboard.** Shows total hours saved, total recipe runs, and the number of
