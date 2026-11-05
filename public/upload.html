@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Moderne · Workshop Telemetry</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body data-page="Upload">
+  <header class="topbar">
+    <a href="/" class="brand">
+      <img id="brand-logo" class="brand-logo" alt="" hidden />
+      <span id="brand-company" class="brand-company">Moderne</span>
+      <span class="brand-sep" aria-hidden="true"></span>
+      <span id="brand-title">Workshop Telemetry</span>
+    </a>
+    <nav class="topnav"><a href="/" class="btn btn-ghost">← Dashboard</a></nav>
+  </header>
+
+  <main class="wrap">
+    <h2 class="page-title">Upload telemetry</h2>
+    <p class="tagline">Drop your Moderne CLI trace folder below. Your recipe runs show up on the dashboard right away, and it's safe to upload the same folder again: files already on the server are skipped.</p>
+
+    <section class="panel">
+      <div class="panel-head"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Upload telemetry</div>
+      <div class="panel-body">
+
+      <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Drop your trace folder here, or press Enter to choose it">
+        <div class="drop-icon">↑</div>
+        <div class="drop-title">Drag your <code>trace</code> folder here</div>
+        <div class="drop-sub">or <button type="button" id="choose" class="linklike">choose the folder</button></div>
+        <input id="folder-input" type="file" webkitdirectory directory multiple hidden />
+      </div>
+
+      <details class="help">
+        <summary>Where do I find <code>~/.moderne/cli/trace</code>?</summary>
+        <ul>
+          <li><b>macOS:</b> in Finder press <kbd>⌘</kbd><kbd>⇧</kbd><kbd>G</kbd>, paste <code class="copy" data-copy="~/.moderne/cli/trace">~/.moderne/cli/trace</code> and press Enter. Then drag the <code>trace</code> folder from Finder onto this page. (<kbd>⌘</kbd><kbd>⇧</kbd><kbd>.</kbd> shows hidden folders.)</li>
+          <li><b>Windows:</b> in File Explorer, paste <code class="copy" data-copy="%USERPROFILE%\.moderne\cli\trace">%USERPROFILE%\.moderne\cli\trace</code> into the address bar.</li>
+          <li><b>Linux:</b> open <code class="copy" data-copy="~/.moderne/cli/trace">~/.moderne/cli/trace</code> in your file manager (<kbd>Ctrl</kbd><kbd>H</kbd> shows hidden folders).</li>
+        </ul>
+      </details>
+      </div>
+    </section>
+
+    <section id="status" class="panel" hidden>
+      <div class="panel-head" id="status-label">Uploading</div>
+      <div class="panel-body">
+      <div class="stats">
+        <div class="stat"><div class="num" id="s-total">0</div><div class="cap">files found</div></div>
+        <div class="stat"><div class="num" id="s-new">0</div><div class="cap">new</div></div>
+        <div class="stat"><div class="num" id="s-dup">0</div><div class="cap">already uploaded</div></div>
+        <div class="stat"><div class="num" id="s-failed">0</div><div class="cap">failed</div></div>
+      </div>
+      <div class="progress"><div id="bar" class="bar"></div></div>
+      <p id="message" class="message"></p>
+      <div class="actions">
+        <a href="/" id="to-dashboard" class="btn btn-primary" hidden>View dashboard →</a>
+        <button type="button" id="again" class="btn" hidden>Upload another folder</button>
+      </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/brand.js"></script>
+  <script src="/upload.js"></script>
+</body>
+</html>

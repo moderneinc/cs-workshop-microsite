@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Moderne · Workshop Telemetry</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body data-page="">
+  <header class="topbar">
+    <a href="/" class="brand">
+      <img id="brand-logo" class="brand-logo" alt="" hidden />
+      <span id="brand-company" class="brand-company">Moderne</span>
+      <span class="brand-sep" aria-hidden="true"></span>
+      <span id="brand-title">Workshop Telemetry</span>
+    </a>
+    <nav class="topnav"><a href="/upload" class="btn btn-primary">↑ Upload telemetry</a></nav>
+  </header>
+
+  <main class="wrap wide">
+    <div class="title-row">
+      <h2 class="page-title">Workshop impact</h2>
+      <span id="live" class="live" title="Updates automatically as new telemetry is uploaded">
+        <i></i><span id="live-text">Connecting…</span>
+      </span>
+    </div>
+    <p id="tagline" class="tagline"></p>
+
+    <section class="metrics" aria-live="polite">
+      <article class="metric" data-color="accent">
+        <div class="metric-label"><i class="dot"></i>Time saved</div>
+        <div class="metric-value"><span id="m-hours">–</span><span class="unit">h</span></div>
+        <p class="metric-desc">Estimated engineering hours saved by every recipe run</p>
+      </article>
+      <article class="metric" data-color="blue">
+        <div class="metric-label"><i class="dot"></i>Recipes run</div>
+        <div class="metric-value"><span id="m-runs">–</span></div>
+        <p class="metric-desc">Total recipe runs across all participants</p>
+      </article>
+      <article class="metric" data-color="success">
+        <div class="metric-label"><i class="dot"></i>People</div>
+        <div class="metric-value"><span id="m-people">–</span></div>
+        <p class="metric-desc">Distinct people who have run recipes</p>
+      </article>
+    </section>
+
+    <section id="savings" class="savings-section" hidden>
+      <div class="section-head">
+        <h3 class="section-title">Capacity unlocked</h3>
+        <span id="rate-note" class="section-note"></span>
+      </div>
+      <div id="recipe-cards" class="recipe-cards" aria-live="polite"></div>
+    </section>
+
+    <section id="empty" class="panel empty" hidden>
+      <div class="panel-body">
+        <div class="drop-icon">↑</div>
+        <div class="drop-title">No telemetry yet</div>
+        <p class="drop-sub">Be the first: upload your <code>~/.moderne/cli/trace</code> folder.</p>
+        <a href="/upload" class="btn btn-primary">Upload telemetry</a>
+      </div>
+    </section>
+
+    <p id="footnote" class="footnote"></p>
+  </main>
+
+  <script src="/brand.js"></script>
+  <script src="/dashboard.js"></script>
+</body>
+</html>

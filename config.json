@@ -1,0 +1,49 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 3000
+  },
+  "storage": {
+    "dir": "./data",
+    "maxFileSizeMb": 200
+  },
+  "metrics": {
+    "rescanIntervalSec": 60
+  },
+  "dashboard": {
+    "hourlyRate": 78,
+    "currency": "USD",
+    "recipeCards": [
+      {
+        "title": "Java 25 upgrade",
+        "recipe": "org.openrewrite.java.migrate.UpgradeToJava25",
+        "minHours": 24,
+        "mediumHours": 52,
+        "maxHours": 80
+      },
+      {
+        "title": "Spring Boot 4.1 upgrade",
+        "recipe": "io.moderne.java.spring.boot4.UpgradeSpringBoot_4_1",
+        "minHours": 40,
+        "mediumHours": 80,
+        "maxHours": 160
+      },
+      {
+        "title": "Gradle 9 migration",
+        "recipe": "org.openrewrite.gradle.MigrateToGradle9",
+        "minHours": 8,
+        "mediumHours": 16,
+        "maxHours": 40
+      }
+    ]
+  },
+  "branding": {
+    "company": "Moderne",
+    "siteTitle": "Workshop Telemetry",
+    "tagline": "Live results from today's workshop. Upload your Moderne CLI trace files to add your recipe runs.",
+    "logoUrl": "",
+    "primary": "#0146b5",
+    "accent": "#9d5ae8",
+    "success": "#26aa88"
+  }
+}

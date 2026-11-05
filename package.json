@@ -1,0 +1,15 @@
+{
+  "name": "moderne-workshop-telemetry",
+  "version": "1.0.0",
+  "description": "Moderne-branded microsite for uploading Moderne CLI trace telemetry (~/.moderne/cli/trace)",
+  "main": "server.js",
+  "type": "commonjs",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  }
+}
