@@ -30,7 +30,7 @@
       },
       {
         "title": "Gradle 9 migration",
-        "recipe": "org.openrewrite.gradle.MigrateToGradle9",
+        "recipe": "org.openrewrite.gradle.migrate.MigrateToGradle9",
         "minHours": 8,
         "mediumHours": 16,
         "maxHours": 40
